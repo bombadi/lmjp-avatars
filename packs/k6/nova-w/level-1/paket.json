@@ -1,0 +1,21 @@
+{
+  "id": "lmjp-k6-nova-w",
+  "level": 1,
+  "name": "Nova (W)",
+  "description": "«Siehst du die Acht?» Nova zieht mit einem LED-Band zwei Schleifen in die Luft. Beim nächsten Beat wechselt die Farbe.",
+  "secret": "Nova übt neue Lichtfiguren zuerst mit einem Schnürsenkel vor dem Spiegel.",
+  "tags": [
+    "Klasse 6",
+    "Glitzer",
+    "Weiblich"
+  ],
+  "preview": "galerie.png",
+  "additionalmedia": [
+    "lichtspur.png"
+  ],
+  "image": "avatar.png",
+  "thumbnail": "profil.png",
+  "states": [
+    "aktion.png"
+  ]
+}
